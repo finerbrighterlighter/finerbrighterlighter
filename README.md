@@ -1,4 +1,4 @@
-<img align="right" width="120" src="duck.svg" alt="Dentist duck">
+<img align="right" width="120" src="duck-dentist.svg" alt="Dentist duck">
 
 ### Htun Teza
 
